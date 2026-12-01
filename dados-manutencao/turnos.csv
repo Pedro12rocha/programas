@@ -1,0 +1,7 @@
+ativo,turno,minutos_previstos,minutos_parados,unidades
+Compressor A,1,480,40,880
+Compressor A,2,480,20,920
+Bomba B,1,480,12,936
+Bomba B,2,240,18,444
+Esteira C,1,480,90,780
+Esteira C,2,480,30,900
